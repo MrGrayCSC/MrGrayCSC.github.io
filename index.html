@@ -1,15 +1,69 @@
 <html>
-
 <head>
-	<div style = "background-color:#FB85FF">
-		<h1> HELLO THIS IS MY GALLERY OF PHOTOS </h1>
-	</div>
+	<title>My Photo Gallery</title>
+	<style>
+		body {
+			font-family: sans-serif;
+		}
+		.gallery-container {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+		}
+		.photo-container {
+			margin: 10px;
+			border: 1px solid #ccc;
+			padding: 5px;
+			background-color: #1FCABF;
+			text-align: center;
+		}
+		h1 {
+			text-align: center;
+		}
+	</style>
 </head>
-
 <body>
-	<div style = "background-color:#1FCABF">
-		<h2> photo1
-		</h2>
-		<img src = "img/scene1.jpg" width:100">
+	<div style="background-color:#FB85FF">
+		<h1>HELLO THIS IS MY GALLERY OF PHOTOS</h1>
 	</div>
+
+	<div class="gallery-container">
+		<div class="photo-container">
+			<h2>photo 1</h2>
+			<img src="img/scene1.jpg" width="200">
+		</div>
+		<div class="photo-container">
+			<h2>photo 2</h2>
+			<img src="img/scene2.jpg" width="200">
+		</div>
+		<div class="photo-container">
+			<h2>photo 3</h2>
+			<img src="img/scene3.jpg" width="200">
+		</div>
+		<div class="photo-container">
+			<h2>photo 4</h2>
+			<img src="img/scene4.jpg" width="200">
+		</div>
+		<div class="photo-container">
+			<h2>photo 5</h2>
+			<img src="img/scene5.jpg" width="200">
+		</div>
+		<div class="photo-container">
+			<h2>photo 6</h2>
+			<img src="img/scene6.jpg" width="200">
+		</div>
+		<div class="photo-container">
+			<h2>photo 7</h2>
+			<img src="img/scene7.jpg" width="200">
+		</div>
+		<div class="photo-container">
+			<h2>photo 8</h2>
+			<img src="img/scene8.jpg" width="200">
+		</div>
+		<div class="photo-container">
+			<h2>photo 9</h2>
+			<img src="img/scene9.jpg" width="200">
+		</div>
+	</div>
+</body>
 </html>
